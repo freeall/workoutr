@@ -1,0 +1,908 @@
+[
+  {
+    "id": "cmbwa0sn305pw9kv1fuveapbm",
+    "name": "Cable Shrugs",
+    "description": "<ol><li>Stand facing a cable machine with your feet shoulder-width apart.</li><li>Grasp the cable handle with an overhand grip and let your arms hang down in front of your body.</li><li>Keeping your arms straight, elevate your shoulders as high as possible by contracting your traps.</li><li>Hold the peak contraction for a moment, then slowly lower your shoulders back down to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/Fqvx5YEOj4I?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/Fqvx5YEOj4I/hqdefault.jpg",
+    "introduction": "<p><strong>Cable shrugs</strong> are an excellent exercise to target and isolate the <strong>trapezius muscles</strong>. Using a cable machine allows for continuous tension, making it ideal for both beginners and advanced athletes seeking optimized trapezius development. Perfect for building and reinforcing a strong upper frame, cable shrugs efficiently fit into an <strong>upper body strength training</strong> program.</p>",
+    "slug": "cable-shrugs",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRAPS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS",
+      "CHEST"
+    ],
+    "equipment": [
+      "CABLE",
+      "BARBELL",
+      "EZ_BAR",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbw9u5ji03gr9kv185h512fg",
+    "name": "Barbell Shrugs",
+    "description": "<ol><li>Stand with your feet shoulder-width apart, holding a barbell in front of your thighs with an overhand grip.</li><li>Keep your back straight and engage your core.</li><li>Shrug your shoulders upward, lifting the barbell as high as possible.</li><li>Squeeze your shoulder blades together at the top of the movement.</li><li>Pause briefly, then lower the barbell back down to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/EBNB0kOR0vc?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/EBNB0kOR0vc/hqdefault.jpg",
+    "introduction": "<p><strong>Barbell shrugs</strong> are a <em>weight training exercise</em> that primarily targets the <strong>trapezius muscles</strong>. Easy to execute, this exercise is excellent for developing <strong>strength and muscle mass</strong> in the trapezius, as well as improving posture. It is suitable for both beginners and advanced practitioners.</p>",
+    "slug": "barbell-shrugs",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRAPS"
+    ],
+    "secondary_muscle": [
+      "CHEST",
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbwa9cml08q49kv1q238xwhe",
+    "name": "Dumbbell Single Arm Shrug",
+    "description": "<ol><li>Stand upright with your feet shoulder-width apart, holding a dumbbell in one hand.</li><li>Keep your back straight and engage your core.</li><li>Slowly shrug the shoulder on the side of the dumbbell as high as possible.</li><li>Hold the contraction at the top of the movement.</li><li>Lower the shoulder slowly back to the starting position.</li><li>Repeat for the recommended number of repetitions, then switch sides.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/QIS9hZbJMe4",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/QIS9hZbJMe4/hqdefault.jpg",
+    "introduction": "<p>The <strong>dumbbell single arm shrugs</strong> are an excellent exercise to build strength and size in the <strong>trapezius muscles</strong>. Working one side at a time can help correct muscle imbalances and improve focus on muscle contraction.</p>",
+    "slug": "dumbbell-single-arm-shrug",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRAPS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbw9ovwk01md9kv1emnntsiy",
+    "name": "Push Up to Side Plank",
+    "description": "<ol><li>Start in a push-up position with your hands slightly wider than shoulder-width apart.</li><li>Lower your chest towards the ground by bending your elbows, keeping your body in a straight line.</li><li>Push through your hands to extend your arms and return to the starting position.</li><li>Shift your weight onto one hand and rotate your body sideways, lifting your other hand towards the ceiling to come into a side plank position.</li><li>Hold the side plank for a few seconds, engaging your core and stabilizing your body.</li><li>Return to the starting position and repeat the push-up, this time rotating to the opposite side for the side plank.</li><li>Continue alternating between push-ups and side planks for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/L0n_t3EVNH8?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/L0n_t3EVNH8/hqdefault.jpg",
+    "introduction": "<p>The <strong>Push Up to Side Plank</strong> combines two classic movements, push-ups and side planks, for a comprehensive exercise that targets the <strong>chest muscles</strong>, <strong>shoulders</strong>, <strong>arms</strong>, and <strong>abs</strong>. This exercise is perfect for enhancing core strength and stability.</p>",
+    "slug": "push-up-to-side-plank",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "CHEST"
+    ],
+    "secondary_muscle": [
+      "ABDOMINALS",
+      "OBLIQUES"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 24
+  },
+  {
+    "id": "cmbw9otvo01lp9kv19w5vl52a",
+    "name": "Dumbbell Push Up",
+    "description": "<ol><li>Start in a push-up position with your hands gripping a pair of dumbbells, shoulder-width apart.</li><li>Keep your body in a straight line from head to heels, engaging your core and glutes.</li><li>Bend your elbows and lower your chest towards the ground, maintaining proper form and control.</li><li>Push through your hands to extend your arms and return to the starting position.</li><li>Repeat for the recommended number of repetitions, focusing on maintaining good form and engaging your chest, shoulders, and triceps.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/nB25A0ZHcJk?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/nB25A0ZHcJk/hqdefault.jpg",
+    "introduction": "<p>The <strong>dumbbell push-ups</strong> are a <em>versatile strength training exercise</em> primarily targeting the <strong>chest muscles</strong>, <strong>shoulders</strong>, and <strong>triceps</strong>. This exercise increases the range of motion compared to standard push-ups, providing a <strong>greater stretch and better muscle activation</strong>. Additionally, using dumbbells can relieve pressure on the wrists.</p>",
+    "slug": "dumbbell-push-up",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "CHEST"
+    ],
+    "secondary_muscle": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbw9m99y00of9kv1281322b2",
+    "name": "Board Press",
+    "description": "<ol><li>Lie on a flat bench with your feet flat on the floor and your back, shoulders, and head in contact with the bench.</li><li>Place boards of varying thicknesses on your chest, stacked horizontally. The number and thickness of the boards depend on your desired range of motion.</li><li>Hold the barbell with a grip width slightly wider than shoulder-width, and lift it off the rack. Position it directly above your chest.</li><li>Lower the barbell down to touch the boards, then press it back up explosively.</li><li>Repeat for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/_Zi0q_ILdsA?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/_Zi0q_ILdsA/hqdefault.jpg",
+    "introduction": "<p>The <strong>board press</strong> is a popular exercise among weightlifters and powerlifters. This exercise focuses on the <strong>lockout phase</strong> of the bench press by limiting the range of motion, which helps to improve specific weak points in the full lift. By using boards of various thicknesses, it is particularly useful for those looking to <strong>increase their max strength</strong>. Additionally, this exercise reduces shoulder strain by minimizing the depth of the descent.</p>",
+    "slug": "board-press",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "CHEST"
+    ],
+    "secondary_muscle": [
+      "TRICEPS"
+    ],
+    "equipment": [
+      "BENCH",
+      "BAR",
+      "BARBELL",
+      "OTHER"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbw9l5dk00au9kv1tateivfk",
+    "name": "Dumbbell Iron Cross",
+    "description": "<ol><li>Stand with your feet shoulder-width apart and hold a dumbbell in each hand.</li><li>Extend your arms out to the sides, parallel to the floor, creating a 'T' shape with your body.</li><li>Squeeze your shoulder blades together and engage your upper back muscles.</li><li>Slowly bring the dumbbells together in front of your chest, crossing them in an 'X' shape.</li><li>Pause for a moment, then return to the starting position by extending your arms back out to the sides.</li><li>Repeat for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/0HXISrKZyuY?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/0HXISrKZyuY/hqdefault.jpg",
+    "introduction": "<p>The <strong>dumbbell iron cross</strong> is an <em>isolation exercise</em> that primarily targets the <strong>shoulder muscles</strong> and the <strong>upper back</strong>. Suitable for all fitness levels, this exercise helps improve <strong>shoulder stability</strong> and strengthens the stabilizing muscles.</p>",
+    "slug": "dumbbell-iron-cross",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "SHOULDERS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbw9ld5y00dh9kv1g1vcb6hq",
+    "name": "Dumbbell Lying One Arm Rear Lateral Raise on bench",
+    "description": "<ol><li>Lie face down on a flat bench with one arm hanging down towards the floor, holding a dumbbell.</li><li>Keeping your arm straight, raise it out to the side until it reaches shoulder height.</li><li>Pause for a moment at the top, then slowly lower the dumbbell back down.</li><li>Repeat for the desired number of repetitions, then switch arms and repeat on the other side.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/MCdhGkVEi28?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/MCdhGkVEi28/hqdefault.jpg",
+    "introduction": "<p>The dumbbell lying one arm rear lateral raise on a bench is an <em>isolation exercise</em> targeting the <strong>rear shoulders</strong>, ideal for <strong>muscle balance</strong>. It requires <strong>coordination and stability</strong>, performed with controlled movements, effective for intermediate to advanced athletes.</p>",
+    "slug": "dumbbell-lying-one-arm-rear-lateral-raise-on-bench",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "SHOULDERS"
+    ],
+    "secondary_muscle": [
+      "ROTATOR_CUFF"
+    ],
+    "equipment": [
+      "BENCH",
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 8
+  },
+  {
+    "id": "cmbw9px8k01zb9kv1yl4agwvd",
+    "name": "Standing Front Raise Dumbbell",
+    "description": "<ol><li>Stand with your feet shoulder-width apart and hold a dumbbell in each hand.</li><li>Keep your arms straight and your palms facing your body.</li><li>Slowly raise the dumbbells in front of you, keeping them at shoulder height.</li><li>Pause for a moment at the top of the movement.</li><li>Lower the dumbbells back down to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/_hPrUWvy-Jc?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/_hPrUWvy-Jc/hqdefault.jpg",
+    "introduction": "<p>The <strong>standing front raise dumbbell</strong> is an <em>isolation exercise</em> primarily targeting the anterior part of the <strong>shoulder muscles</strong>. It is suitable for both beginners and advanced athletes, promoting <strong>muscle definition</strong> and enhancing <strong>upper body strength</strong>. This exercise can be incorporated into a varied weight training routine to maximize results.</p>",
+    "slug": "standing-front-raise-dumbbell",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "SHOULDERS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 20
+  },
+  {
+    "id": "cmbw9siw902w69kv14hkqoyn2",
+    "name": "Lying High Bench Barbell Curls (Spider curl)",
+    "description": "<ol><li>Lie face down on a high bench with your chest supported and your arms hanging straight down, holding a barbell with an underhand grip, palms facing up.</li><li>Keep your chest against the bench and your feet planted firmly on the floor.</li><li>Curl the barbell upward towards your shoulders, squeezing your biceps at the top of the movement.</li><li>Lower the barbell back down in a controlled manner, extending your arms fully.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/vBUKoWyck58?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/vBUKoWyck58/hqdefault.jpg",
+    "introduction": "<p>The <strong>Lying High Bench Barbell Curls (Spider curl)</strong> is an effective <em>isolation exercise</em> that targets the <strong>biceps</strong>. It's beginner-friendly when using moderate weight but is also highly favored by advanced lifters for developing <strong>muscle mass</strong> and arm definition. In addition to biceps, this exercise slightly engages the forearms.</p>",
+    "slug": "lying-high-bench-barbell-curls-spider-curl",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "BICEPS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 20
+  },
+  {
+    "id": "cmbw9p5fm01pk9kv1zw64mksu",
+    "name": "Close-Grip Standing Barbell Curl",
+    "description": "<ol><li>Stand with your feet shoulder-width apart and hold a barbell with an underhand grip, hands shoulder-width apart.</li><li>Keep your elbows close to your sides and curl the barbell up towards your shoulders, contracting your biceps.</li><li>Pause at the top of the movement and then slowly lower the barbell back down to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/ODzZn3glYMc?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/ODzZn3glYMc/hqdefault.jpg",
+    "introduction": "<p>The <strong>close-grip standing barbell curl</strong> is a fundamental <em>exercise</em> ideal for targeting the <strong>biceps</strong>. Suitable for all skill levels, this exercise aids in developing <strong>strength and muscle mass</strong>, also engaging the forearm and shoulders as stabilizer muscles.</p>",
+    "slug": "close-grip-standing-barbell-curl",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "BICEPS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BAR",
+      "EZ_BAR"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 10
+  },
+  {
+    "id": "cmbw9znz905bh9kv19nyjw323",
+    "name": "Standing Hammer Curls",
+    "description": "<ol><li>Stand upright with a dumbbell in each hand, palms facing your body.</li><li>Keep your elbows close to your torso and your upper arms stationary.</li><li>Contract your biceps as you curl the dumbbells up towards your shoulders.</li><li>Keep your wrists in a neutral position throughout the movement.</li><li>Pause for a moment at the top of the curl, then slowly lower the dumbbells back down.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/3cLGtAvdLuI?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/3cLGtAvdLuI/hqdefault.jpg",
+    "introduction": "<p>The <strong>standing hammer curls</strong> are a great exercise for targeting the <strong>biceps</strong> and <strong>forearms</strong>. By using a neutral grip, this exercise reduces strain on the wrist while providing maximum arm contraction. It is suitable for both beginners and advanced athletes.</p>",
+    "slug": "standing-hammer-curls",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "BICEPS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 20
+  },
+  {
+    "id": "cmbw9v9qw03uw9kv1abzv3nrn",
+    "name": "Alternating Heel Touches",
+    "description": "<ol><li>Lie on your back with your knees bent and feet flat on the floor.</li><li>Place your arms alongside your body, palms down.</li><li>Contract your abdominal muscles and lift your shoulders and head slightly off the floor.</li><li>Keeping the abs engaged, reach one arm to touch the opposite heel, then return to the starting position.</li><li>Alternate sides by reaching the other arm to touch the opposite heel.</li><li>Continue alternating the movements while keeping the abs engaged.</li><li>Repeat the movement for the recommended duration.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/ZSAAMH8C8Qg?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/ZSAAMH8C8Qg/hqdefault.jpg",
+    "introduction": "<p>The <strong>alternating heel touches</strong> are excellent for targeting the <em>oblique abdominal muscles</em>. This bodyweight exercise is perfect for both beginners and advanced athletes looking to tone their abs. Adding this exercise to your routine helps improve <strong>core stability</strong> and <strong>oblique strength</strong>.</p>",
+    "slug": "alternating-heel-touches",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "OBLIQUES"
+    ],
+    "secondary_muscle": [
+      "ABDOMINALS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 13
+  },
+  {
+    "id": "cmbw9xabu04jf9kv1obu0ay9j",
+    "name": "Oblique Crunches",
+    "description": "<ol><li>Lie on your back with your knees bent and feet flat on the ground.</li><li>Place your hands behind your head or cross them over your chest.</li><li>Engage your core and lift your upper body, bringing your right elbow towards your left knee.</li><li>Lower your upper body back down and repeat on the other side, bringing your left elbow towards your right knee.</li><li>Continue alternating sides and repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/jf_6W5moHKs?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/jf_6W5moHKs/hqdefault.jpg",
+    "introduction": "<p>The <strong>oblique crunches</strong> are a great exercise to target the <em>oblique abdominal muscles</em> and enhance core stability. Beneficial for strengthening the core and sculpting the waistline, this exercise is suitable for practitioners of all levels.</p>",
+    "slug": "oblique-crunches",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "OBLIQUES"
+    ],
+    "secondary_muscle": [
+      "ABDOMINALS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 24
+  },
+  {
+    "id": "cmbw9u1xf03fh9kv1kqqkhpvs",
+    "name": "Standing Barbell Twist",
+    "description": "<ol><li>Stand with your feet shoulder-width apart, holding a barbell with both hands in front of your chest.</li><li>Keep your back straight and engage your core.</li><li>Rotate your torso to one side, twisting from your waist.</li><li>Pause briefly at the end range of the movement, feeling the stretch in your obliques.</li><li>Rotate back to the starting position and then repeat the twist to the opposite side.</li><li>Continue alternating sides for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/tCXgX9MuAhY?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/tCXgX9MuAhY/hqdefault.jpg",
+    "introduction": "<p>The <strong>standing barbell twist</strong> is an excellent exercise to target the <strong>oblique muscles</strong> and improve core mobility. This exercise is suitable for both beginners and advanced practitioners, allowing them to work on trunk rotation and strengthen stabilizing muscles.</p>",
+    "slug": "standing-barbell-twist",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "OBLIQUES"
+    ],
+    "secondary_muscle": [
+      "ABDOMINALS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 10
+  },
+  {
+    "id": "cmbw9o3ai01cf9kv1j05ageco",
+    "name": "Side Jackknife",
+    "description": "<ol><li>Lie on your side with your legs extended and stacked on top of each other.</li><li>Place your bottom arm straight out in front of you for support.</li><li>Engage your core muscles and lift your top leg and upper body off the ground, bringing them towards each other.</li><li>Pause briefly at the top, then lower back down to the starting position.</li><li>Repeat for the recommended number of repetitions, then switch sides.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/IDMjbdFyKw0?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/IDMjbdFyKw0/hqdefault.jpg",
+    "introduction": "<p>The <strong>side jackknife</strong>, also known as <em>oblique crunches</em>, is an <em>isolation exercise</em> that specifically targets the <strong>oblique muscles</strong> in the abdominal area. Perfect for sculpting the lateral muscles and enhancing <strong>core stability</strong>, this exercise is beneficial for both beginners and advanced athletes.</p>",
+    "slug": "side-jackknife",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "ABDOMINALS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbw9xhwd04lm9kv15uhjrxly",
+    "name": "3:4 Sit Up",
+    "description": "<ol><li>Lie on your back with your knees bent and feet flat on the floor.</li><li>Place your hands behind your head, elbows out to the sides.</li><li>Engage your core and lift your upper body off the floor, reaching towards your knees.</li><li>Slowly lower your upper body back down to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/9xCCC_f118E?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/9xCCC_f118E/hqdefault.jpg",
+    "introduction": "<p>The <strong>sit-up</strong> is a classic exercise for <strong>strengthening the abdominal muscles</strong>. While it seems straightforward, proper execution is crucial to avoid unnecessary lower back strain and <strong>maximize effectiveness</strong>.</p>",
+    "slug": "3-4-sit-up",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "ABDOMINALS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "NA"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbw9uyst03qx9kv1dhoohhub",
+    "name": "Bench Tuck Crunches",
+    "description": "<ol><li>Lie flat on a bench with your back against the bench and your feet resting on the floor.</li><li>Bend your knees and bring them toward your chest, slightly lifting your hips off the bench.</li><li>Contract your abdominal muscles and lift your shoulders and head off the bench toward your knees.</li><li>Pause at the top of the contraction, then slowly lower your back down until it touches the bench.</li><li>Repeat the movement for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/T9Sed2qyvb0?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/T9Sed2qyvb0/hqdefault.jpg",
+    "introduction": "<p>The <strong>Bench Tuck Crunches</strong> are a great exercise for targeting the <em>abdominal muscles</em>, especially the <strong>rectus abdominis</strong>. This exercise is perfect for those aiming to strengthen their core and improve overall stability. It is suitable for both beginners and advanced practitioners.</p>",
+    "slug": "bench-tuck-crunches",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "ABDOMINALS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 24
+  },
+  {
+    "id": "cmbwa8ckf08d19kv16uwd0se3",
+    "name": "Incline Bench Wrist Curl",
+    "description": "<ol><li>Stand with your feet shoulder-width apart, holding a barbell with an underhand grip, palms facing forward.</li><li>Keep your back straight and engage your core.</li><li>Curl the barbell upward by bending your elbows, keeping your upper arms stationary.</li><li>Squeeze your biceps at the top of the movement.</li><li>Lower the barbell back down in a controlled manner.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/XI_hZoTmGF0",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/XI_hZoTmGF0/hqdefault.jpg",
+    "introduction": "<p>The <strong>incline bench wrist curl</strong> is an exercise primarily targeting the <strong>forearm muscles</strong>. It's perfect for strengthening and developing the lower part of the arms, adding definition and grip strength. Whether you're a beginner or advanced, this exercise is an excellent addition to your arm workout routine.</p>",
+    "slug": "incline-bench-wrist-curl",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "FOREARMS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BAR",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 8
+  },
+  {
+    "id": "cmbwa4j1p07129kv1e8srq5b8",
+    "name": "Wrist Circles (Warm-up)",
+    "description": "<ol><li>Stand with your feet shoulder-width apart.</li><li>Extend your arms in front of you at shoulder height.</li><li>Make small circles with your wrists, keeping your arms still.</li><li>Perform for the recommended duration.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/DxlU-S9jYAM",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/DxlU-S9jYAM/hqdefault.jpg",
+    "introduction": "<p>The <strong>wrist circles</strong> are a simple yet effective <em>warm-up exercise</em>. They help prepare the <strong>wrist muscles</strong> for more intense exercises, thereby reducing the risk of injury.</p>",
+    "slug": "wrist-circles-warm-up",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "FOREARMS"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbwa8t5y08j19kv12fx2p7ed",
+    "name": "Dumbbell Finger Curls (Female)",
+    "description": "<ol><li>Stand with your feet shoulder-width apart, holding a dumbbell in each hand with your palms facing up.</li><li>Keep your elbows close to your body and curl the dumbbells towards your shoulders.</li><li>Hold the contraction at the top for a moment.</li><li>Lower the dumbbells back down to the starting position in a controlled manner.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/SjEppJ2YY28",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/SjEppJ2YY28/hqdefault.jpg",
+    "introduction": "<p>The <strong>dumbbell finger curls</strong> are an <em>isolation exercise</em> specially designed to strengthen and tone the <strong>finger and forearm muscles</strong>. This exercise is particularly beneficial for females looking to enhance their <strong>grip strength</strong> and develop aesthetically balanced forearms.</p>",
+    "slug": "dumbbell-finger-curls-female",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "FOREARMS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 8
+  },
+  {
+    "id": "cmbw9qxgo02cn9kv1vmq9igtl",
+    "name": "Alternating Reverse Dumbbell Lunges",
+    "description": "<ol><li>Stand with your feet hip-width apart, holding a dumbbell in each hand with your palms facing your body.</li><li>Take a step back with one foot, lowering your back knee towards the ground while keeping your front knee bent at a 90-degree angle.</li><li>Push through your front heel to return to the starting position.</li><li>Alternate legs, stepping back with the opposite foot and repeating the lunge movement.</li><li>Continue alternating legs for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/Afulja0oF0M?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/Afulja0oF0M/hqdefault.jpg",
+    "introduction": "<p>The <strong>alternating reverse dumbbell lunges</strong> are an excellent <em>compound exercise</em> that primarily targets the <strong>quadriceps</strong>, <strong>hamstrings</strong>, and <strong>glutes</strong>. This exercise is perfect for enhancing balance, coordination, and lower body strength. It is an ideal choice for both beginners and advanced athletes, easily fitting into any strength training routine.</p>",
+    "slug": "alternating-reverse-dumbbell-lunges",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "QUADRICEPS"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS",
+      "GROIN"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 15
+  },
+  {
+    "id": "cmbw9p9iu01qy9kv19ik29zd1",
+    "name": "Barbell Front Squats",
+    "description": "<ol><li>Stand with your feet shoulder-width apart and position a barbell across the front of your shoulders, resting on your fingertips.</li><li>Engage your core, keep your chest up, and lower your hips down into a squat position, keeping your knees in line with your toes.</li><li>Go as low as you comfortably can while maintaining proper form, then push through your heels to return to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/Fy0fJFoIov4?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/Fy0fJFoIov4/hqdefault.jpg",
+    "introduction": "<p>The <strong>barbell front squats</strong>, also known as <em>front squats</em>, are a <em>compound exercise</em> that primarily targets the <strong>quadriceps</strong>, while also engaging the glutes and lower back. This move is great for improving strength, stability, and mobility. It is beneficial for athletes of all levels and helps build a solid foundation for other complex movements like the <strong>clean and jerk</strong>.</p>",
+    "slug": "barbell-front-squats",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "QUADRICEPS"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 19
+  },
+  {
+    "id": "cmbw9pn2u01vj9kv163zvu5iq",
+    "name": "Sandbag Squat Jumps",
+    "description": "<ol><li>Stand with your feet shoulder-width apart, holding the sandbag in front of you with arms extended.</li><li>Bend your knees and hips to descend into a squat position.</li><li>Explode upward, jumping as high as possible, while tossing the sandbag upward.</li><li>Land softly, bending your knees to cushion the landing, then return to the squat position.</li><li>Repeat the movement for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/wvk-tGIeJ-A?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/wvk-tGIeJ-A/hqdefault.jpg",
+    "introduction": "<p>The <strong>sandbag squat jumps</strong> are an excellent plyometric exercise that combines the benefits of the traditional squat with the explosiveness of jumping. This exercise promotes the <strong>development of power</strong>, enhances <em>muscular endurance</em>, and increases <strong>leg strength</strong>. Recommended for advanced athletes, it requires a good level of technical skill to avoid injuries.</p>",
+    "slug": "sandbag-squat-jumps",
+    "type": "PLYOMETRICS",
+    "primary_muscle": [
+      "QUADRICEPS"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "NA"
+    ],
+    "repetition_time": 4
+  },
+  {
+    "id": "cmbwa3xmc06th9kv1chqrju7w",
+    "name": "Single-Leg Dumbbell Calf Raise",
+    "description": "<ol><li>Stand on one leg with the other leg slightly bent behind you.</li><li>Hold a dumbbell in one hand, letting it hang at your side.</li><li>Raise your heel off the ground, balancing on the ball of your foot.</li><li>Lower your heel back down to the ground.</li><li>Repeat for the recommended number of repetitions, then switch legs.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/FkH6JbygoAU",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/FkH6JbygoAU/hqdefault.jpg",
+    "introduction": "<p>The <strong>single-leg dumbbell calf raise</strong> is a <em>strengthening exercise</em> that primarily targets the <strong>calf muscles</strong>. It enhances not only strength but also balance and ankle stability. Suitable for all levels, this exercise is great for improving body coordination.</p>",
+    "slug": "single-leg-dumbbell-calf-raise",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "CALVES"
+    ],
+    "secondary_muscle": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbwa3fh406n79kv1zvf6yahe",
+    "name": "Quick Mini Jumps",
+    "description": "<ol><li>Start in a standing position with your feet hip-width apart.</li><li>Quickly alternate bringing your knees up towards your chest, as if running in place.</li><li>Keep your core engaged and maintain a fast pace.</li><li>Use your arms to help drive the movement.</li><li>Continue for the desired duration or number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/WWRsShePVTU",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/WWRsShePVTU/hqdefault.jpg",
+    "introduction": "<p>The <strong>quick mini jumps</strong> are a great cardiovascular exercise aimed at improving your <em>agility</em> and <strong>heart rate</strong>. Easy to perform anywhere, they require no equipment and suit all fitness levels.</p>",
+    "slug": "quick-mini-jumps",
+    "type": "CARDIO",
+    "primary_muscle": [
+      "CALVES"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "NA"
+    ],
+    "repetition_time": 3
+  },
+  {
+    "id": "cmbw9xkms04ml9kv1iy9sn8af",
+    "name": "Barbell Seated Calf Raises",
+    "description": "<ol><li>Sit on a bench with your feet flat on the floor and a barbell resting on your upper thighs.</li><li>Place the balls of your feet on an elevated surface such as a block or weight plate.</li><li>Raise your heels as high as you can by extending your ankles.</li><li>Slowly lower your heels back down until you feel a stretch in your calves.</li><li>Repeat the movement for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/7FrJYxZlbP4?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/7FrJYxZlbP4/hqdefault.jpg",
+    "introduction": "<p>The <strong>barbell seated calf raise</strong> is a crucial exercise for developing the lower part of the <strong>legs</strong>, specifically targeting the <strong>calf muscles</strong>. This exercise provides effective isolation in a seated position, minimizing the involvement of other muscle groups to maximize calf activation.</p>",
+    "slug": "barbell-seated-calf-raises",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "CALVES"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BARBELL",
+      "BAR",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 10
+  },
+  {
+    "id": "cmbw9mrov00v99kv1r2dunlzs",
+    "name": "Stiff Leg Dead from a Deficit",
+    "description": "<ol><li>Place a barbell on the floor in front of you.</li><li>Stand on a platform or weight plates to create a deficit, with the balls of your feet on the edge and your heels hanging off.</li><li>With a shoulder-width or slightly wider stance, bend at the hips and grab the barbell with an overhand grip.</li><li>Keep your back straight and your core engaged as you lift the barbell by extending your hips and standing upright.</li><li>As you stand up, maintain a slight bend in your knees and focus on using your hamstrings and glutes to drive the movement.</li><li>Lower the barbell back down by hinging at the hips and bending your knees slightly.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/nzZyIcydGR8?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/nzZyIcydGR8/hqdefault.jpg",
+    "introduction": "<p>The <strong>stiff leg deadlift from a deficit</strong> is a key <em>compound exercise</em> for developing the posterior chain, especially the <strong>hamstrings</strong> and <strong>glutes</strong>. This exercise increases the range of motion compared to a standard deadlift, which can help build muscle power and endurance. Recommended for intermediate to advanced athletes, it requires proper technique to avoid injury.</p>",
+    "slug": "stiff-leg-deadlift-deficit",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "secondary_muscle": [
+      "BACK",
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbw9oq5201kf9kv16wvnp3ws",
+    "name": "Bodyweight Bridges",
+    "description": "<ol><li>Lie flat on your back with your knees bent and your feet flat on the ground, hip-width apart.</li><li>Place your arms by your sides, palms facing down.</li><li>Engage your glutes and core, and press through your heels to lift your hips off the ground, forming a straight line from your knees to your shoulders.</li><li>Pause briefly at the top of the movement, then lower your hips back down to the starting position with control.</li><li>Repeat for the recommended number of repetitions, focusing on maintaining proper form and engaging your glutes and core throughout the exercise.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/_uL8BJbX4eg?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/_uL8BJbX4eg/hqdefault.jpg",
+    "introduction": "<p>The <strong>bodyweight bridges</strong> are an excellent <em>strength training exercise</em> primarily targeting the <strong>glute muscles</strong> and <strong>hamstrings</strong>. This exercise is ideal for <strong>strengthening the lower body</strong> while improving <strong>core stability</strong>. Suitable for athletes of all levels, it can be performed anywhere without specific equipment.</p>",
+    "slug": "bodyweight-bridges",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "secondary_muscle": [
+      "ABDOMINALS"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 5
+  },
+  {
+    "id": "cmbw9s7qx02sf9kv104yurl6q",
+    "name": "Straight Leg Bodyweight Glute Kickbacks",
+    "description": "<ol><li>Start on all fours with your hands directly under your shoulders and your knees directly under your hips.</li><li>Extend one leg straight back, keeping it parallel to the floor.</li><li>Squeeze your glutes and kick your leg back as far as you comfortably can.</li><li>Pause for a moment at the top of the movement, then return to the starting position.</li><li>Repeat with the other leg.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/tc0ldvYByLY?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/tc0ldvYByLY/hqdefault.jpg",
+    "introduction": "<p>The <strong>straight leg bodyweight glute kickback</strong> is an excellent bodyweight exercise to target the <strong>glute muscles</strong> and strengthen the <strong>hamstrings</strong>. Suitable for all fitness levels, it can be included in routines for both beginners and advanced athletes. This exercise helps improve <strong>balance</strong> and <strong>core stability</strong> while sculpting the lower body.</p>",
+    "slug": "straight-leg-bodyweight-glute-kickbacks",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "secondary_muscle": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 12
+  },
+  {
+    "id": "cmbw9r0dd02di9kv19qtj044d",
+    "name": "Kneeling Cable Tricep Extensions Over the Head",
+    "description": "<ol><li>Kneel down in front of a cable machine with a rope attachment.</li><li>Grasp the rope with both hands, palms facing up, and position your hands overhead.</li><li>Keep your upper arms stationary and engage your core.</li><li>Extend your elbows and bring your hands down towards the back of your head, keeping your upper arms close to your ears.</li><li>Pause briefly at the bottom of the movement, then slowly return to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/vd1UI2uPxQ0?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/vd1UI2uPxQ0/hqdefault.jpg",
+    "introduction": "<p>The <strong>kneeling cable tricep extensions over the head</strong> specifically target the <strong>tricep muscles</strong>. This exercise is perfect for effectively isolating and training the triceps, suitable for both beginners and advanced athletes. Kneeling in front of a cable machine allows for proper control and a full range of motion to maximize muscle development.</p>",
+    "slug": "kneeling-cable-tricep-extensions-over-the-head",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRICEPS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "CABLE",
+      "EZ_BAR",
+      "BARBELL",
+      "BAR"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 7
+  },
+  {
+    "id": "cmbwa0cgi05k59kv16xvo8f5m",
+    "name": "Incline Dumbbell Tricep Extensions",
+    "description": "<ol><li>Set an incline bench at a moderate incline (around 45 degrees).</li><li>Sit on the bench with a dumbbell in each hand and your palms facing inwards.</li><li>Extend your arms fully overhead, keeping your upper arms close to your head and your elbows pointing forward.</li><li>Bend your elbows and lower the dumbbells down towards the sides of your head, maintaining control.</li><li>Pause briefly at the bottom of the movement, then extend your arms to raise the dumbbells back to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/Eeh82kcrVrw?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/Eeh82kcrVrw/hqdefault.jpg",
+    "introduction": "<p>The <strong>incline dumbbell tricep extensions</strong> are perfect for specifically targeting the <strong>triceps</strong>. The incline enhances the focus on the long head of the triceps. This exercise requires good technique to effectively isolate the muscle and can be an excellent addition to your routine to maximize <strong>arm development</strong>.</p>",
+    "slug": "incline-dumbbell-tricep-extensions",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRICEPS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 5
+  },
+  {
+    "id": "cmbw9ohjw01hh9kv1hrzveula",
+    "name": "Kneeling Tricep Kickbacks",
+    "description": "<ol><li>Stand with your feet shoulder-width apart and slightly bend your knees.</li><li>Hinge forward at your hips, keeping your back straight and parallel to the ground.</li><li>Hold a dumbbell in each hand and bring your upper arms close to your sides, with your elbows bent at a 90-degree angle.</li><li>Extend your arms straight back, keeping your upper arms stationary.</li><li>Pause for a moment at the top of the movement, then slowly lower the dumbbells back to the starting position.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/i__ebQzDgmI?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/i__ebQzDgmI/hqdefault.jpg",
+    "introduction": "<p>The <strong>dumbbell kickback</strong> is an <em>isolation exercise</em> targeting primarily the <strong>triceps muscle</strong>. This exercise is ideal for developing the back part of the arm and is suitable for athletes of all levels. The <strong>kneeling tricep kickback</strong> offers improved <em>stability</em> and more precise targeting of the <strong>triceps</strong>.</p>",
+    "slug": "kneeling-tricep-kickbacks",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "TRICEPS"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BENCH",
+      "DUMBBELL"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 3
+  },
+  {
+    "id": "cmbw9smjj02xg9kv15h430e9i",
+    "name": "Sky Divers",
+    "description": "<ol><li>Start by lying face down on an exercise mat or the floor.</li><li>Extend your arms straight out in front of you and your legs straight behind you.</li><li>Simultaneously lift your arms, chest, and legs off the ground as high as you can.</li><li>Keep your gaze down to maintain proper alignment and engage your core muscles.</li><li>Hold the lifted position for a few seconds, then lower your arms, chest, and legs back down to the starting position.</li><li>Repeat for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/iE5CpHnfmd0?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/iE5CpHnfmd0/hqdefault.jpg",
+    "introduction": "<p>The <strong>Sky Divers</strong> is a fantastic exercise for strengthening the <em>posterior chain muscles</em>, including the <strong>erector spinae muscles</strong>, <strong>glutes</strong>, and <strong>hamstrings</strong>. This exercise is particularly useful for improving <strong>core stability</strong> and preventing lower back pain.</p>",
+    "slug": "sky-divers",
+    "type": "CROSSFIT",
+    "primary_muscle": [
+      "BACK"
+    ],
+    "secondary_muscle": [],
+    "equipment": [
+      "BODY_ONLY"
+    ],
+    "mechanics_type": [
+      "NA"
+    ],
+    "repetition_time": 20
+  },
+  {
+    "id": "cmbw9tos903as9kv1n8nj80x5",
+    "name": "Band Assisted Chin Ups",
+    "description": "<ol><li>Attach a resistance band to a pull-up bar or secure it around the bar.</li><li>Place one knee or foot into the loop of the resistance band, creating assistance.</li><li>Grab the pull-up bar with an underhand grip, hands shoulder-width apart.</li><li>Hang from the bar with your arms fully extended and your core engaged.</li><li>Initiate the chin-up movement by pulling your chest towards the bar, bending your elbows and squeezing your shoulder blades together.</li><li>Continue pulling until your chin is above the bar.</li><li>Lower yourself back down with control, fully extending your arms.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/tKZ_IjDX7fA?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/tKZ_IjDX7fA/hqdefault.jpg",
+    "introduction": "<p>The <strong>Band Assisted Chin Ups</strong> are an excellent way for beginners to build strength required for <em>unassisted chin-ups</em>. This exercise primarily targets the <strong>biceps</strong> and the <strong>latissimus dorsi</strong>, while also engaging the <strong>scapular muscles</strong>. Perfect for those looking to improve strength progressively and in a controlled manner.</p>",
+    "slug": "band-assisted-chin-ups",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "BACK"
+    ],
+    "secondary_muscle": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "PULLUP_BAR"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 26
+  },
+  {
+    "id": "cmbw9p04801nr9kv1mf2fttk2",
+    "name": "Single Arm Rows",
+    "description": "<ol><li>Stand next to a bench or sturdy support and place one knee and hand on the bench, keeping your back parallel to the ground.</li><li>Hold a dumbbell in your opposite hand, allowing it to hang straight down towards the ground.</li><li>Engage your back muscles and pull the dumbbell up towards your hip, keeping your elbow close to your body and squeezing your shoulder blades together.</li><li>Lower the dumbbell back down with control and repeat for the recommended number of repetitions.</li><li>Switch sides and repeat the exercise with the other arm.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/9hfJV3waTYU?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/9hfJV3waTYU/hqdefault.jpg",
+    "introduction": "<p>The <strong>single arm rows</strong> is a <em>compound exercise</em> that primarily targets the <strong>back muscles</strong>, particularly the latissimus dorsi and rhomboids. This exercise helps improve <strong>core strength and stability</strong> while correcting muscle imbalances between the left and right sides of the body.</p>",
+    "slug": "single-arm-rows",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "BACK"
+    ],
+    "secondary_muscle": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "COMPOUND"
+    ],
+    "repetition_time": 18
+  },
+  {
+    "id": "cmbwa1rgx061x9kv1curckapl",
+    "name": "Banded Hip Thrust",
+    "description": "<ol><li>Lie on your back with your knees bent and feet flat on the floor, hip-width apart.</li><li>Place a resistance band just above your knees.</li><li>Press through your heels and lift your hips towards the ceiling, squeezing your glutes at the top.</li><li>Lower your hips back down to the starting position.</li><li>Repeat for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/G2lFkA9tOO0",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/G2lFkA9tOO0/hqdefault.jpg",
+    "introduction": "<p>The <strong>banded hip thrust</strong> is an excellent exercise to strengthen and build the <strong>glute muscles</strong>. This movement is particularly effective for enhancing hip and glute activation, and it is suitable for all training levels.</p>",
+    "slug": "banded-hip-thrust",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "GLUTES"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS",
+      "ABDOMINALS"
+    ],
+    "equipment": [
+      "BANDS"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbwa27yx067m9kv1d18f1ua4",
+    "name": "45-Degree Back Extension with Band",
+    "description": "<ol><li>Attach a resistance band to a low anchor point.</li><li>Stand facing away from the anchor point, with the band secured around your hips.</li><li>With your feet shoulder-width apart, hinge at the hips and lean forward slightly.</li><li>Extend your hips by driving your legs back and up, squeezing your glutes at the top of the movement.</li><li>Lower back down in a controlled manner.</li><li>Repeat for the recommended number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/oUDhdBtGfaU",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/oUDhdBtGfaU/hqdefault.jpg",
+    "introduction": "<p>The <strong>45-degree back extension with band</strong> is an effective <em>exercise</em> that primarily targets the <strong>lower back and glute muscles</strong>. This exercise not only enhances <strong>lower back strength</strong> but also promotes <strong>muscle development</strong> in the hamstrings. It's ideal for both beginners and advanced practitioners.</p>",
+    "slug": "45-degree-back-extension-band",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "GLUTES"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "BANDS"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 6
+  },
+  {
+    "id": "cmbw9ljuc00fq9kv1s0ncwqhz",
+    "name": "Alternating Bench Glute Kickbacks",
+    "description": "<ol><li>Start by positioning yourself on all fours, with your hands on the ground and your knees on a bench.</li><li>Keep your back straight and your core engaged.</li><li>Begin by kicking one leg back, straightening it and squeezing your glutes at the top of the movement.</li><li>Lower your leg back down and repeat the movement with the other leg.</li><li>Alternate legs and repeat for the desired number of repetitions.</li></ol>",
+    "fullVideoUrl": "https://www.youtube.com/embed/KiQzJz6Pq-I?autoplay=1",
+    "fullVideoImageUrl": "https://img.youtube.com/vi/KiQzJz6Pq-I/hqdefault.jpg",
+    "introduction": "<p>The <strong>alternating bench glute kickbacks</strong> are a great <em>isolation exercise</em> to target the <strong>glutes</strong>. This versatile exercise enhances hip mobility and stabilization while strengthening the lower body muscles. Suitable for both beginners and advanced practitioners, it promotes <strong>harmonious muscle development</strong> as a complement to other compound movements.</p>",
+    "slug": "alternating-bench-glute-kickbacks",
+    "type": "STRENGTH",
+    "primary_muscle": [
+      "GLUTES"
+    ],
+    "secondary_muscle": [
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "CABLE",
+      "BENCH"
+    ],
+    "mechanics_type": [
+      "ISOLATION"
+    ],
+    "repetition_time": 6
+  }
+]
