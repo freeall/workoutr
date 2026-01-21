@@ -13,6 +13,7 @@ export const generateWorkout = ({
   lengthMinutes = 20,
 }) => {
   const targetSeconds = Math.max(5, lengthMinutes) * 60
+  const exerciseCount = Math.max(1, Math.ceil(lengthMinutes / 2))
   const filtered = exercises.filter((exercise) => {
     const equipmentMatch = exercise.equipment.some((item) =>
       equipment.includes(item),
@@ -33,15 +34,29 @@ export const generateWorkout = ({
   )
   const workout = []
   let totalSeconds = 0
-  let safety = 0
+  const uniquePool = [...source]
+  const chosen = []
 
-  while (totalSeconds < targetSeconds && safety < 60) {
-    const exercise = pickRandom(source)
-    const reps = Math.floor(6 + Math.random() * 12)
+  while (chosen.length < exerciseCount) {
+    if (uniquePool.length) {
+      const index = Math.floor(Math.random() * uniquePool.length)
+      chosen.push(uniquePool.splice(index, 1)[0])
+    } else {
+      chosen.push(pickRandom(source))
+    }
+  }
+
+  const targetPerExercise = targetSeconds / chosen.length
+
+  chosen.forEach((exercise, index) => {
+    const reps = Math.max(
+      1,
+      Math.round(targetPerExercise / exercise.repetitionTime),
+    )
     const exerciseSeconds = reps * exercise.repetitionTime
 
     workout.push({
-      id: `${exercise.id}-${Date.now()}-${safety}`,
+      id: `${exercise.id}-${Date.now()}-${index}`,
       exerciseId: exercise.id,
       name: exercise.name,
       description: exercise.description,
@@ -59,9 +74,8 @@ export const generateWorkout = ({
       totalTime: exerciseSeconds,
     })
 
-    totalSeconds += exerciseSeconds + REST_TIME
-    safety += 1
-  }
+    totalSeconds += exerciseSeconds
+  })
 
   return {
     workout,

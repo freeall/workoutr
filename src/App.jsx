@@ -7,6 +7,7 @@ import WorkoutCard from './components/WorkoutCard'
 import WorkoutOverlay from './components/WorkoutOverlay'
 import { bodyParts } from './data/bodyParts'
 import { equipmentOptions } from './data/equipment'
+import exercises from '../data/exercises.json'
 import { generateWorkout, formatSeconds, REST_TIME } from './utils/workout'
 
 const STORAGE_KEY = 'workoutr-state'
@@ -34,7 +35,16 @@ const loadState = () => {
 }
 
 const saveState = (state) => {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
+  const workoutIds = state.workout.map((item) => item.exerciseId)
+  const completedIds = state.completed.map((item) => item.exerciseId)
+  const payload = {
+    ...state,
+    workout: undefined,
+    completed: undefined,
+    workoutIds,
+    completedIds
+  }
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
 }
 
 const formatNumber = (value) => (value === '' ? '' : Number(value))
@@ -43,6 +53,44 @@ const getCompletedCount = (runState, total) => {
   if (runState.phase === 'done') return total
   if (runState.phase === 'rest') return Math.min(runState.currentIndex, total)
   return Math.max(0, runState.currentIndex)
+}
+
+const buildWorkoutFromIds = (ids, lengthMinutes) => {
+  if (!ids?.length) return []
+  const targetSeconds = Math.max(5, lengthMinutes) * 60
+  const targetPerExercise = targetSeconds / ids.length
+  const exerciseMap = new Map(exercises.map((exercise) => [exercise.id, exercise]))
+
+  return ids
+    .map((id, index) => {
+      const exercise = exerciseMap.get(id)
+      if (!exercise) return null
+      const reps = Math.max(
+        1,
+        Math.round(targetPerExercise / exercise.repetitionTime)
+      )
+      const exerciseSeconds = reps * exercise.repetitionTime
+
+      return {
+        id: `${exercise.id}-rehydrated-${index}`,
+        exerciseId: exercise.id,
+        name: exercise.name,
+        description: exercise.description,
+        introduction: exercise.introduction,
+        slug: exercise.slug,
+        type: exercise.type,
+        mechanicsType: exercise.mechanicsType,
+        reps,
+        repetitionTime: exercise.repetitionTime,
+        primaryMuscle: exercise.primaryMuscle,
+        secondaryMuscles: exercise.secondaryMuscles,
+        equipment: exercise.equipment,
+        fullVideoImageUrl: exercise.fullVideoImageUrl,
+        fullVideoUrl: exercise.fullVideoUrl,
+        totalTime: exerciseSeconds
+      }
+    })
+    .filter(Boolean)
 }
 
 const getLoopingVideoUrl = (videoUrl) => {
@@ -66,7 +114,17 @@ const getLoopingVideoUrl = (videoUrl) => {
 const WorkoutApp = () => {
   const [step, setStep] = useState(1)
   const [view, setView] = useState('create')
-  const [state, setState] = useState(defaultState)
+  const [state, setState] = useState(() => {
+    const stored = loadState()
+    if (stored.workoutIds || stored.completedIds) {
+      return {
+        ...stored,
+        workout: buildWorkoutFromIds(stored.workoutIds, stored.lengthMinutes),
+        completed: buildWorkoutFromIds(stored.completedIds, stored.lengthMinutes)
+      }
+    }
+    return stored
+  })
   const [bodySvg, setBodySvg] = useState('')
   const svgRef = useRef(null)
   const [activeExercise, setActiveExercise] = useState(null)
@@ -78,10 +136,6 @@ const WorkoutApp = () => {
     restRemaining: REST_TIME,
     isPaused: false,
   })
-
-  useEffect(() => {
-    setState(loadState())
-  }, [])
 
   useEffect(() => {
     saveState(state)
@@ -105,6 +159,7 @@ const WorkoutApp = () => {
   }, [])
 
   useEffect(() => {
+    if (view !== 'create' || step !== 3) return
     if (!svgRef.current) return
 
     const nodes = svgRef.current.querySelectorAll('[data-elem]')
@@ -114,7 +169,7 @@ const WorkoutApp = () => {
 
       node.classList.toggle('is-active', state.muscles.includes(key))
     })
-  }, [bodySvg, state.muscles])
+  }, [bodySvg, state.muscles, step, view])
 
   useEffect(() => {
     if (
@@ -592,7 +647,7 @@ const WorkoutApp = () => {
                 </div>
               </div>
               <Button size="lg" className="mt-8 w-full" onClick={handleStart}>
-                Play workout
+                Start workout
               </Button>
             </div>
           </div>

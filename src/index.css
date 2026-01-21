@@ -23,20 +23,60 @@ body {
   border-radius: 999px;
 }
 
-[data-elem] {
+[data-elem],
+[data-elem] * {
   cursor: pointer;
-  fill: #97a3b6 !important;
+  fill: #97a3b6;
   transition: fill 150ms ease-out, stroke 150ms ease-out;
 }
 
-[data-elem]:hover {
-  fill: #71a4f4 !important;
+[data-elem]:hover,
+[data-elem]:hover * {
+  fill: #71a4f4;
 }
 
-[data-elem].is-active {
-  fill: #4181ee !important;
+[data-elem].is-active,
+[data-elem].is-active * {
+  fill: #4181ee;
 }
 
-[data-elem].is-active:hover {
-  fill: #4181ee !important;
+[data-elem].is-active:hover,
+[data-elem].is-active:hover * {
+  fill: #4181ee;
+}
+
+
+/* For the body-parts */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.fill-transparent {
+  fill: transparent !important;
+}
+
+.ease-out {
+  animation-timing-function: cubic-bezier(0, 0, .2, 1);
+}
+
+.duration-100 {
+  animation-duration: .1s;
+}
+
+.ease-out {
+  transition-timing-function: cubic-bezier(0, 0, .2, 1);
+}
+
+.duration-100 {
+  transition-duration: .1s;
+}
+
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+  transition-duration: .15s;
+}
+
+.fill-slate-400 {
+  fill: #94a3b8;
 }
