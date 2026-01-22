@@ -17,7 +17,7 @@ const WorkoutCard = ({ item, index, onSelect }) => {
       <div className='flex-1'>
         <p className='text-sm font-semibold text-white'>{item.name}</p>
         <p className='text-xs text-slate-400'>
-          {item.reps} reps · {formatSeconds(item.totalTime)}
+          {formatSeconds(item.totalTime)}
         </p>
       </div>
       <div className='text-xs font-semibold text-slate-400'>#{index + 1}</div>

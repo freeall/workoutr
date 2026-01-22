@@ -13,7 +13,7 @@ export const generateWorkout = ({
   lengthMinutes = 20,
 }) => {
   const targetSeconds = Math.max(5, lengthMinutes) * 60
-  const exerciseCount = Math.max(1, Math.ceil(lengthMinutes / 2))
+  const exerciseCount = Math.max(1, Math.round(lengthMinutes))
   const filtered = exercises.filter((exercise) => {
     const equipmentMatch = exercise.equipment.some((item) =>
       equipment.includes(item),
@@ -46,14 +46,8 @@ export const generateWorkout = ({
     }
   }
 
-  const targetPerExercise = targetSeconds / chosen.length
-
   chosen.forEach((exercise, index) => {
-    const reps = Math.max(
-      1,
-      Math.round(targetPerExercise / exercise.repetitionTime),
-    )
-    const exerciseSeconds = reps * exercise.repetitionTime
+    const exerciseSeconds = 60
 
     workout.push({
       id: `${exercise.id}-${Date.now()}-${index}`,
@@ -64,8 +58,7 @@ export const generateWorkout = ({
       slug: exercise.slug,
       type: exercise.type,
       mechanicsType: exercise.mechanicsType,
-      reps,
-      repetitionTime: exercise.repetitionTime,
+      durationSeconds: exerciseSeconds,
       primaryMuscle: exercise.primaryMuscle,
       secondaryMuscles: exercise.secondaryMuscles,
       equipment: exercise.equipment,

@@ -42,7 +42,7 @@ const saveState = (state) => {
     workout: undefined,
     completed: undefined,
     workoutIds,
-    completedIds
+    completedIds,
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
 }
@@ -59,17 +59,15 @@ const buildWorkoutFromIds = (ids, lengthMinutes) => {
   if (!ids?.length) return []
   const targetSeconds = Math.max(5, lengthMinutes) * 60
   const targetPerExercise = targetSeconds / ids.length
-  const exerciseMap = new Map(exercises.map((exercise) => [exercise.id, exercise]))
+  const exerciseMap = new Map(
+    exercises.map((exercise) => [exercise.id, exercise]),
+  )
 
   return ids
     .map((id, index) => {
       const exercise = exerciseMap.get(id)
       if (!exercise) return null
-      const reps = Math.max(
-        1,
-        Math.round(targetPerExercise / exercise.repetitionTime)
-      )
-      const exerciseSeconds = reps * exercise.repetitionTime
+      const exerciseSeconds = Math.max(15, Math.round(targetPerExercise))
 
       return {
         id: `${exercise.id}-rehydrated-${index}`,
@@ -80,14 +78,13 @@ const buildWorkoutFromIds = (ids, lengthMinutes) => {
         slug: exercise.slug,
         type: exercise.type,
         mechanicsType: exercise.mechanicsType,
-        reps,
-        repetitionTime: exercise.repetitionTime,
+        durationSeconds: exerciseSeconds,
         primaryMuscle: exercise.primaryMuscle,
         secondaryMuscles: exercise.secondaryMuscles,
         equipment: exercise.equipment,
         fullVideoImageUrl: exercise.fullVideoImageUrl,
         fullVideoUrl: exercise.fullVideoUrl,
-        totalTime: exerciseSeconds
+        totalTime: exerciseSeconds,
       }
     })
     .filter(Boolean)
@@ -120,7 +117,10 @@ const WorkoutApp = () => {
       return {
         ...stored,
         workout: buildWorkoutFromIds(stored.workoutIds, stored.lengthMinutes),
-        completed: buildWorkoutFromIds(stored.completedIds, stored.lengthMinutes)
+        completed: buildWorkoutFromIds(
+          stored.completedIds,
+          stored.lengthMinutes,
+        ),
       }
     }
     return stored
@@ -131,8 +131,7 @@ const WorkoutApp = () => {
   const [runState, setRunState] = useState({
     phase: 'idle',
     currentIndex: 0,
-    currentRep: 1,
-    repRemaining: 0,
+    exerciseRemaining: 0,
     restRemaining: REST_TIME,
     isPaused: false,
   })
@@ -187,21 +186,8 @@ const WorkoutApp = () => {
     const timer = setInterval(() => {
       setRunState((prev) => {
         if (prev.phase === 'exercise') {
-          if (prev.repRemaining > 1) {
-            return { ...prev, repRemaining: prev.repRemaining - 1 }
-          }
-
-          const currentExercise = state.workout[prev.currentIndex]
-          if (!currentExercise) {
-            return { ...prev, phase: 'done' }
-          }
-
-          if (prev.currentRep < currentExercise.reps) {
-            return {
-              ...prev,
-              currentRep: prev.currentRep + 1,
-              repRemaining: currentExercise.repetitionTime,
-            }
+          if (prev.exerciseRemaining > 1) {
+            return { ...prev, exerciseRemaining: prev.exerciseRemaining - 1 }
           }
 
           const nextIndex = prev.currentIndex + 1
@@ -219,9 +205,6 @@ const WorkoutApp = () => {
             phase: 'rest',
             restRemaining: REST_TIME,
             currentIndex: nextIndex,
-            currentRep: 1,
-            repRemaining:
-              state.workout[nextIndex]?.repetitionTime || prev.repRemaining,
           }
         }
 
@@ -234,8 +217,8 @@ const WorkoutApp = () => {
           return {
             ...prev,
             phase: 'exercise',
-            currentRep: 1,
-            repRemaining: nextExercise?.repetitionTime || prev.repRemaining,
+            exerciseRemaining:
+              nextExercise?.durationSeconds || prev.exerciseRemaining,
           }
         }
 
@@ -257,10 +240,9 @@ const WorkoutApp = () => {
 
   const totalWorkoutTime = useMemo(() => {
     if (!state.workout.length) return 0
-    return state.workout.reduce(
-      (sum, item) => sum + item.totalTime + REST_TIME,
-      0,
-    )
+    const base = state.workout.reduce((sum, item) => sum + item.totalTime, 0)
+    const restTotal = Math.max(0, state.workout.length - 1) * REST_TIME
+    return base + restTotal
   }, [state.workout])
 
   const handleGenerate = () => {
@@ -281,8 +263,7 @@ const WorkoutApp = () => {
     setRunState({
       phase: 'exercise',
       currentIndex: 0,
-      currentRep: 1,
-      repRemaining: first.repetitionTime,
+      exerciseRemaining: first.durationSeconds,
       restRemaining: REST_TIME,
       isPaused: false,
     })
@@ -295,6 +276,22 @@ const WorkoutApp = () => {
     setState((prev) => ({ ...prev, completed }))
     setView('summary')
     setRunState((prev) => ({ ...prev, phase: 'idle' }))
+  }
+
+  const handleSkip = () => {
+    const nextIndex = runState.currentIndex + 1
+    if (nextIndex >= state.workout.length) {
+      setRunState((prev) => ({ ...prev, phase: 'done' }))
+      return
+    }
+
+    setRunState((prev) => ({
+      ...prev,
+      phase: 'rest',
+      restRemaining: REST_TIME,
+      currentIndex: nextIndex,
+      isPaused: false,
+    }))
   }
 
   const handleBodyClick = (event) => {
@@ -332,8 +329,7 @@ const WorkoutApp = () => {
         </header>
 
         {view === 'create' && (
-          <div className="grid gap-10 lg:grid-cols-[1.1fr,1fr]">
-            <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
+          <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-4">
                   {[1, 2, 3].map((value) => (
@@ -462,25 +458,6 @@ const WorkoutApp = () => {
                         </div>
                       )}
                     </div>
-                    <div className="flex flex-wrap gap-3">
-                      {bodyParts.map((part) => (
-                        <TogglePill
-                          key={part.id}
-                          label={part.name}
-                          selected={state.muscles.includes(part.id)}
-                          onClick={() =>
-                            setState((prev) => ({
-                              ...prev,
-                              muscles: prev.muscles.includes(part.id)
-                                ? prev.muscles.filter(
-                                    (entry) => entry !== part.id,
-                                  )
-                                : [...prev.muscles, part.id],
-                            }))
-                          }
-                        />
-                      ))}
-                    </div>
                     <div className="rounded-2xl border border-slate-700/60 bg-slate-900/60 p-4">
                       <div className="flex items-center justify-between text-sm text-slate-400">
                         <span>Workout length</span>
@@ -526,67 +503,11 @@ const WorkoutApp = () => {
                   )}
                 </div>
               </div>
-            </div>
-
-            <div className="flex flex-col justify-between gap-6 rounded-3xl border border-slate-700/60 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-slate-900/40 p-8">
-              <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                  Ready mode
-                </p>
-                <h2 className="mt-3 text-2xl font-semibold text-white">
-                  Build a session that fits your gear and goals.
-                </h2>
-                <p className="mt-4 text-sm text-slate-400">
-                  Select what you have, choose the muscles to attack, and decide
-                  how long you want to train. We will handle the timing and
-                  pacing for you.
-                </p>
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div className="rounded-2xl bg-slate-800/60 p-4 text-sm text-slate-300">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    Equipment
-                  </p>
-                  <p className="mt-2 font-semibold text-white">
-                    {state.equipment.length
-                      ? `${state.equipment.length} selected`
-                      : 'None yet'}
-                  </p>
-                </div>
-                <div className="rounded-2xl bg-slate-800/60 p-4 text-sm text-slate-300">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    Muscles
-                  </p>
-                  <p className="mt-2 font-semibold text-white">
-                    {state.muscles.length
-                      ? `${state.muscles.length} picked`
-                      : 'None yet'}
-                  </p>
-                </div>
-                <div className="rounded-2xl bg-slate-800/60 p-4 text-sm text-slate-300">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    Time
-                  </p>
-                  <p className="mt-2 font-semibold text-white">
-                    {state.lengthMinutes} min
-                  </p>
-                </div>
-                <div className="rounded-2xl bg-slate-800/60 p-4 text-sm text-slate-300">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    Status
-                  </p>
-                  <p className="mt-2 font-semibold text-white">
-                    Ready to build
-                  </p>
-                </div>
-              </div>
-            </div>
           </div>
         )}
 
         {view === 'preview' && (
-          <div className="grid gap-8 lg:grid-cols-[1.1fr,1fr]">
-            <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
+          <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
@@ -604,58 +525,24 @@ const WorkoutApp = () => {
                   Edit
                 </Button>
               </div>
-              <div className="mt-6 flex flex-col gap-4">
-                {state.workout.map((item, index) => (
-                  <WorkoutCard
-                    key={item.id}
-                    item={item}
-                    index={index}
-                    onSelect={setActiveExercise}
-                  />
-                ))}
-              </div>
+            <div className="mt-6 flex flex-col gap-4">
+              {state.workout.map((item, index) => (
+                <WorkoutCard
+                  key={item.id}
+                  item={item}
+                  index={index}
+                  onSelect={setActiveExercise}
+                />
+              ))}
             </div>
-            <div className="rounded-3xl border border-slate-700/60 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-slate-900/40 p-8">
-              <h3 className="text-xl font-semibold text-white">Let’s go</h3>
-              <p className="mt-3 text-sm text-slate-400">
-                Hit play when you are ready. We will count reps, track rests,
-                and keep you moving.
-              </p>
-              <div className="mt-6 rounded-2xl border border-slate-700/60 bg-slate-900/70 p-5">
-                <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                  Plan summary
-                </p>
-                <div className="mt-4 flex flex-col gap-3 text-sm text-slate-300">
-                  <div className="flex items-center justify-between">
-                    <span>Equipment</span>
-                    <span className="font-semibold text-white">
-                      {state.equipment.length || 'None'}
-                    </span>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <span>Muscle focus</span>
-                    <span className="font-semibold text-white">
-                      {state.muscles.length || 'None'}
-                    </span>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <span>Length</span>
-                    <span className="font-semibold text-white">
-                      {state.lengthMinutes} min
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <Button size="lg" className="mt-8 w-full" onClick={handleStart}>
-                Start workout
-              </Button>
-            </div>
+            <Button size="lg" className="mt-8 w-full" onClick={handleStart}>
+              Start workout
+            </Button>
           </div>
         )}
 
         {view === 'run' && currentExercise && (
-          <div className="grid gap-8 lg:grid-cols-[1.1fr,1fr]">
-            <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
+          <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
@@ -694,32 +581,31 @@ const WorkoutApp = () => {
                     )}
                   </div>
                 </div>
-                <div className="rounded-3xl bg-slate-800/60 p-6">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    Rep counter
-                  </p>
-                  <p className="mt-4 text-4xl font-semibold text-white">
-                    {runState.currentRep} / {currentExercise.reps}
-                  </p>
-                  <p className="mt-2 text-sm text-slate-400">
-                    {currentExercise.reps - runState.currentRep} reps left
-                  </p>
-                </div>
-                <div className="rounded-3xl bg-slate-800/60 p-6">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
-                    {runState.phase === 'rest' ? 'Rest timer' : 'Rep timer'}
-                  </p>
-                  <p className="mt-4 text-4xl font-semibold text-white">
-                    {runState.phase === 'rest'
-                      ? formatSeconds(runState.restRemaining)
-                      : formatSeconds(runState.repRemaining)}
-                  </p>
-                  <p className="mt-2 text-sm text-slate-400">
-                    {runState.phase === 'rest'
-                      ? 'Get ready for the next move.'
-                      : `Each rep is ${currentExercise.repetitionTime}s`}
-                  </p>
-                </div>
+                {runState.phase === 'rest' ? (
+                  <div className="rounded-3xl bg-slate-800/60 p-6">
+                    <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
+                      Rest timer
+                    </p>
+                    <p className="mt-4 text-4xl font-semibold text-white">
+                      {formatSeconds(runState.restRemaining)}
+                    </p>
+                    <p className="mt-2 text-sm text-slate-400">
+                      Get ready for the next move.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="rounded-3xl bg-slate-800/60 p-6">
+                    <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
+                      Exercise timer
+                    </p>
+                    <p className="mt-4 text-4xl font-semibold text-white">
+                      {formatSeconds(runState.exerciseRemaining)}
+                    </p>
+                    <p className="mt-2 text-sm text-slate-400">
+                      {formatSeconds(currentExercise.durationSeconds)} total
+                    </p>
+                  </div>
+                )}
               </div>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -731,6 +617,13 @@ const WorkoutApp = () => {
                       className="flex-1"
                     >
                       Stop workout
+                    </Button>
+                    <Button
+                      tone="surface"
+                      onClick={handleSkip}
+                      className="flex-1"
+                    >
+                      Skip exercise
                     </Button>
                     <Button
                       className="flex-1"
@@ -753,74 +646,38 @@ const WorkoutApp = () => {
                   </Button>
                 )}
               </div>
-            </div>
-
-            <div className="rounded-3xl border border-slate-700/60 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-slate-900/40 p-8">
-              <h3 className="text-xl font-semibold text-white">Up next</h3>
-              <p className="mt-2 text-sm text-slate-400">
-                Stay locked in. Rest for {REST_TIME}s between exercises.
-              </p>
-              <div className="mt-6 flex flex-col gap-3">
-                {state.workout.slice(runState.currentIndex + 1).map((item) => (
-                  <div
-                    key={item.id}
-                    className="flex items-center gap-3 rounded-2xl border border-slate-700/70 bg-slate-900/60 p-3 text-sm"
-                  >
-                    <img
-                      src={item.fullVideoImageUrl}
-                      alt={item.name}
-                      className="h-10 w-10 rounded-lg bg-slate-800/70 object-contain p-2"
-                    />
-                    <div>
-                      <p className="font-semibold text-white">{item.name}</p>
-                      <p className="text-xs text-slate-400">{item.reps} reps</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
         )}
 
         {view === 'summary' && (
-          <div className="grid gap-8 lg:grid-cols-[1.1fr,1fr]">
-            <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
+          <div className="rounded-3xl border border-slate-700/70 bg-slate-900/60 p-8">
               <h2 className="text-2xl font-semibold text-white">
                 Session recap
               </h2>
               <p className="mt-2 text-sm text-slate-400">
                 {state.completed.length} exercises completed.
               </p>
-              <div className="mt-6 flex flex-col gap-4">
-                {state.completed.map((item, index) => (
-                  <WorkoutCard
-                    key={item.id}
-                    item={item}
-                    index={index}
-                    onSelect={setActiveExercise}
-                  />
-                ))}
-              </div>
+            <div className="mt-6 flex flex-col gap-4">
+              {state.completed.map((item, index) => (
+                <WorkoutCard
+                  key={item.id}
+                  item={item}
+                  index={index}
+                  onSelect={setActiveExercise}
+                />
+              ))}
             </div>
-            <div className="rounded-3xl border border-slate-700/60 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-slate-900/40 p-8">
-              <h3 className="text-xl font-semibold text-white">Next move</h3>
-              <p className="mt-2 text-sm text-slate-400">
-                Want another round or need to tweak the plan?
-              </p>
-              <div className="mt-8 flex flex-col gap-4">
-                <Button onClick={() => setView('preview')}>
-                  Review workout
-                </Button>
-                <Button
-                  tone="surface"
-                  onClick={() => {
-                    setView('create')
-                    setStep(1)
-                  }}
-                >
-                  Build a new one
-                </Button>
-              </div>
+            <div className="mt-8 flex flex-col gap-4">
+              <Button onClick={() => setView('preview')}>Review workout</Button>
+              <Button
+                tone="surface"
+                onClick={() => {
+                  setView('create')
+                  setStep(1)
+                }}
+              >
+                Build a new one
+              </Button>
             </div>
           </div>
         )}
