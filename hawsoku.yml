@@ -1,6 +1,8 @@
+name: workoutr
 type: static
 hosting: s3-cloudfront
 
-deploy:
-  workflow: .github/workflows/deploy-aws.yml
+build:
+  workflow: .github/workflows/build.yml
   branch: main
+  artifact: site
