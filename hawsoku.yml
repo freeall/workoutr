@@ -1,0 +1,6 @@
+type: static
+hosting: s3-cloudfront
+
+deploy:
+  workflow: .github/workflows/deploy-aws.yml
+  branch: main
