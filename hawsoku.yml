@@ -1,4 +1,3 @@
-name: workoutr
 type: static
 hosting: s3-cloudfront
 
